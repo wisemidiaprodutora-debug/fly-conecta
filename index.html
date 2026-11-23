@@ -9,16 +9,17 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=78">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&family=Sansation:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=83">
 </head>
-<body>
+<body class="tema-black">
 
 <!-- ===== Header ===== -->
 <header class="header" id="topo">
   <div class="wrap header__inner">
     <a href="#topo" class="brand" aria-label="Flyconecta — início">
-      <img src="assets/logo-flyconecta-dark.png" alt="Flyconecta" width="205" height="50">
+      <img class="brand__dark" src="assets/logo-flyconecta-dark.png" alt="Flyconecta" width="205" height="50">
+      <img class="brand__light" src="assets/logo-flyconecta-white.png" alt="" width="205" height="50" aria-hidden="true">
     </a>
 
     <nav class="nav" id="nav">
@@ -47,19 +48,21 @@
 
 <main>
 
-<!-- ===== Hero — campanha + planos rotativos ===== -->
-<section class="hero" id="hero">
+<!-- ===== Hero — campanha + planos rotativos =====
+     Campanha Black (23/11 a 29/11): para voltar à Conexão Premiada, reverter o commit da campanha Black. -->
+<section class="hero hero--black" id="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
   <div class="wrap hero__grid">
     <div class="hero__promo">
-      <p class="hero__eyebrow">Campanha do mês</p>
-      <h1 class="hero__title">Assine a Fly e concorra na Conexão&nbsp;Premiada</h1>
-      <p class="hero__text">A cada contrato assinado você recebe um número da sorte e concorre a <strong>4 iPhones 17</strong>, <strong>4 Alexas</strong>, <strong>1 Smart TV 50"</strong> e <strong>1 scooter elétrica</strong>.</p>
-      <p class="hero__draw">Sorteio dia <strong>28/12</strong>, ao vivo. <a href="regulamento/">Ver regulamento</a></p>
+      <p class="hero__eyebrow">Modo black ligado · 23 a 29/11</p>
+      <h1 class="hero__title">Sorte dobrada e ajuda&nbsp;dobrada</h1>
+      <p class="hero__text">Contrate a Flyconecta esta semana e ganhe <strong>o dobro de números da sorte</strong> na Conexão Premiada. A doação à <strong>Casa de Repouso Nova Família</strong> também dobra.</p>
+      <p class="hero__draw">Sorteio ao vivo em <strong>28/12</strong>. <a href="regulamento/">Ver regulamento</a></p>
+      <p class="hero__legal">Válido até 29/11, às 23h59.</p>
     </div>
 
     <figure class="hero__campaign">
-      <img class="hero__seal" src="assets/hero/selo.png" alt="Selo Conexão Premiada — Flyconecta" width="760" height="397">
-      <img class="hero__prizes" src="assets/hero/premios.png" alt="Prêmios: scooter elétrica, 4 iPhones 17, Alexas e Smart TV 50 polegadas" width="820" height="409">
+      <img class="hero__black" src="assets/black/modo-black.webp" alt="Modo Black — Flyconecta" width="2000" height="1114">
     </figure>
 
     <div class="hero__side">
@@ -77,10 +80,10 @@
 <!-- ===== Trust strip ===== -->
 <section class="strip">
   <div class="wrap strip__inner">
-    <div class="strip__item"><b>10</b><span><a href="#cobertura">cidades atendidas</a></span></div>
+    <div class="strip__item"><b>11</b><span><a href="#cobertura">cidades atendidas</a></span></div>
     <div class="strip__item"><b>70+</b><span>canais de TV inclusos</span></div>
     <div class="strip__item">
-      <b>5P1P</b><span>1 refeição doada a cada 5 planos · <a href="#social">saiba mais</a></span>
+      <b>5P1P</b><span>Ajuda dobrada na semana Black · <a href="#social">saiba mais</a></span>
     </div>
   </div>
 </section>
@@ -99,6 +102,7 @@
         <h3>FlyLight</h3>
         <div class="plan__speed">300 <span>MEGA</span></div>
         <div class="plan__price"><i>R$</i> 89<sup>,90</sup> <span>/mês</span></div>
+        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlyLight">+ de 60 canais de TV</a></li>
@@ -111,6 +115,7 @@
         <h3>FlySpeed</h3>
         <div class="plan__speed">600 <span>MEGA</span></div>
         <div class="plan__price"><i>R$</i> 99<sup>,90</sup> <span>/mês</span></div>
+        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlySpeed">+ de 70 canais de TV</a></li>
@@ -125,6 +130,7 @@
         <h3>FlyPower</h3>
         <div class="plan__speed">1 <span>GIGA</span></div>
         <div class="plan__price"><i>R$</i> 119<sup>,90</sup> <span>/mês</span></div>
+        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlyPower">+ de 70 canais de TV</a></li>
@@ -138,6 +144,7 @@
         <h3>FlySeleção</h3>
         <div class="plan__speed">1 <span>GIGA</span></div>
         <div class="plan__price"><i>R$</i> 149<sup>,90</sup> <span>/mês</span></div>
+        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlySeleção">+ de 70 canais de TV</a></li>
@@ -210,10 +217,17 @@
 <section class="section social" id="social">
   <div class="social__bg" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="wrap">
-    <header class="social__head">
-      <span class="eyebrow">5P1P · Ação do mês</span>
-      <h2>A cada 5 planos vendidos, 1 refeição doada</h2>
-      <p>O 5P1P (5 planos, 1 refeição) é o programa social da Flyconecta. Funciona assim: a cada 5 planos Flyconecta vendidos, doamos 1 refeição a uma instituição da nossa região. Quando você assina a Fly, você também ajuda a colocar comida na mesa de quem precisa.</p>
+    <header class="social__head social__head--black">
+      <div>
+        <span class="eyebrow">5P1P · Ação do mês</span>
+        <h2>A cada 5 planos vendidos, 1 refeição doada</h2>
+        <p>O 5P1P (5 planos, 1 refeição) é o programa social da Flyconecta. Funciona assim: a cada 5 planos Flyconecta vendidos, doamos 1 refeição a uma instituição da nossa região. Quando você assina a Flyconecta, você também ajuda a colocar comida na mesa de quem precisa.</p>
+      </div>
+      <!-- Campanha Black (23/11 a 29/11) -->
+      <aside class="social__double">
+        <img src="assets/black/selo-2x.webp" alt="2X" width="1000" height="548" loading="lazy">
+        <p><b>Ajuda dobrada</b> Na semana do Modo Black, a doação à Casa de Repouso Nova Família dobra. Quem contrata ajuda em dobro.</p>
+      </aside>
     </header>
 
     <div class="social__inner">
@@ -221,13 +235,13 @@
            O conteúdo abaixo só aparece enquanto a API não responde. -->
       <article class="inst">
         <figure class="inst__photo">
-          <img src="assets/5p1p/acdc-taquarivai-colagem.jpg" alt="Logo da ACDC Taquarivaí cercado de fotos das crianças e da visita da Fly à instituição" width="640" height="480" loading="lazy">
+          <img src="assets/black/modo-black.webp" alt="Modo Black — Flyconecta" width="640" height="480" loading="lazy">
         </figure>
         <div class="inst__body">
           <span class="inst__label">Instituição ajudada no mês</span>
-          <h3 class="inst__name">ACDC Taquarivaí</h3>
+          <h3 class="inst__name">Casa de Repouso Nova Família</h3>
           <p class="inst__call">Faça parte desse projeto</p>
-          <p class="inst__text">A ACDC Taquarivaí recebe cerca de 30 crianças no contraturno escolar. Lá elas têm reforço nos estudos, música, esporte e tempo para brincar. A instituição vive de doações, e é para ela que vão as refeições do 5P1P neste mês.</p>
+          <p class="inst__text">A Casa de Repouso Nova Família, em Campina do Monte Alegre, oferece cuidados diários, alimentação, atividades recreativas e momentos de convivência. É mantida por colaboradores e doações.</p>
           <button type="button" class="btn btn--light" data-pix-open>Colabore via PIX</button>
         </div>
       </article>
@@ -448,84 +462,65 @@
 
 <!-- ===== Cobertura ===== -->
 <section class="section section--tint" id="cobertura">
-  <div class="wrap cover__inner">
-    <div class="cover__copy">
-      <span class="eyebrow">Cobertura</span>
-      <h2>A Fly já chega em 10 cidades</h2>
-      <ul class="cover__cities" aria-label="Cidades atendidas">
-        <li>Angatuba</li>
-        <li>Itapetininga</li>
-        <li>Capão Bonito</li>
-        <li>São Miguel Arcanjo</li>
-        <li>Pilar do Sul</li>
-        <li>Buri</li>
-        <li>Taquarivaí</li>
-        <li>Campina do Monte Alegre</li>
-        <li>Paranapanema</li>
-        <li>Rechã</li>
-      </ul>
-      <p>Confira se o seu endereço já tem fibra Fly disponível. É só chamar no WhatsApp com o seu CEP que a gente verifica na hora.</p>
-      <a class="btn btn--primary btn--lg" data-ref="site-disponibilidade" href="https://wa.me/5515997388161?text=Quero%20verificar%20a%20disponibilidade%20no%20meu%20endere%C3%A7o" target="_blank" rel="noopener">Verificar disponibilidade</a>
-      <p class="cover__hint">Atendimento: seg. a sex. 8h–20h · sáb. 9h–18h<br>dom. e feriados 9h–18h</p>
+  <div class="wrap">
+    <div class="cover__top">
+      <div class="cover__copy">
+        <span class="eyebrow">Cobertura</span>
+        <h2>A Flyconecta já chega em 11 cidades</h2>
+        <ul class="cover__cities" aria-label="Cidades atendidas">
+          <li>Angatuba</li>
+          <li>Itapetininga</li>
+          <li>Sorocaba</li>
+          <li>Capão Bonito</li>
+          <li>São Miguel Arcanjo</li>
+          <li>Pilar do Sul</li>
+          <li>Buri</li>
+          <li>Taquarivaí</li>
+          <li>Campina do Monte Alegre</li>
+          <li>Paranapanema</li>
+          <li>Rechã</li>
+        </ul>
+      </div>
+      <div class="cover__cta">
+        <p>Confira se o seu endereço já tem fibra Flyconecta disponível. É só chamar no WhatsApp com o seu CEP que a gente verifica na hora.</p>
+        <a class="btn btn--primary btn--lg" data-ref="site-disponibilidade" href="https://wa.me/5515997388161?text=Quero%20verificar%20a%20disponibilidade%20no%20meu%20endere%C3%A7o" target="_blank" rel="noopener">Verificar disponibilidade</a>
+        <p class="cover__hint">Atendimento: seg. a sex. 8h–20h · sáb. 9h–18h<br>dom. e feriados 9h–18h</p>
+      </div>
     </div>
-    <div class="cover__map">
-      <svg class="netmap" viewBox="0 42 650 346" role="img" aria-label="Rede Flyconecta: um núcleo central conectado às 10 cidades atendidas — Angatuba, Itapetininga, Capão Bonito, São Miguel Arcanjo, Pilar do Sul, Buri, Taquarivaí, Campina do Monte Alegre, Paranapanema e Rechã">
-        <g class="netmap__spokes">
-          <line x1="330" y1="215" x2="330" y2="75"/>
-          <line x1="330" y1="215" x2="471" y2="102"/>
-          <line x1="330" y1="215" x2="558" y2="172"/>
-          <line x1="330" y1="215" x2="558" y2="258"/>
-          <line x1="330" y1="215" x2="471" y2="328"/>
-          <line x1="330" y1="215" x2="330" y2="355"/>
-          <line x1="330" y1="215" x2="189" y2="328"/>
-          <line x1="330" y1="215" x2="102" y2="258"/>
-          <line x1="330" y1="215" x2="102" y2="172"/>
-          <line x1="330" y1="215" x2="189" y2="102"/>
-        </g>
-        <g class="netmap__pulses">
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="0s"   repeatCount="indefinite" path="M0 0 L0 -140"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M0 0 L141 -113"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M0 0 L228 -43"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M0 0 L228 43"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M0 0 L141 113"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite" path="M0 0 L0 140"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="0.2s" repeatCount="indefinite" path="M0 0 L-141 113"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="1.4s" repeatCount="indefinite" path="M0 0 L-228 43"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M0 0 L-228 -43"/></circle>
-          <circle cx="330" cy="215" r="4"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M0 0 L-141 -113"/></circle>
-        </g>
-        <circle class="netmap__hubring" cx="330" cy="215" r="30"/>
-        <circle class="netmap__hub" cx="330" cy="215" r="24"/>
-        <g class="netmap__hubicon">
-          <path d="M314 216a22 22 0 0 1 32 0"/>
-          <path d="M319 222a15 15 0 0 1 22 0"/>
-          <circle cx="330" cy="228" r="2.6"/>
-        </g>
-        <g class="netmap__dots">
-          <circle cx="330" cy="75" r="6"/>
-          <circle cx="471" cy="102" r="6"/>
-          <circle cx="558" cy="172" r="6"/>
-          <circle cx="558" cy="258" r="6"/>
-          <circle cx="471" cy="328" r="6"/>
-          <circle cx="330" cy="355" r="6"/>
-          <circle cx="189" cy="328" r="6"/>
-          <circle cx="102" cy="258" r="6"/>
-          <circle cx="102" cy="172" r="6"/>
-          <circle cx="189" cy="102" r="6"/>
-        </g>
-        <g class="netmap__labels">
-          <text x="330" y="57" text-anchor="middle">Angatuba</text>
-          <text x="487" y="99" text-anchor="start">Itapetininga</text>
-          <text x="574" y="176" text-anchor="start">Capão Bonito</text>
-          <text x="574" y="254" text-anchor="start">São Miguel<tspan x="574" dy="13">Arcanjo</tspan></text>
-          <text x="487" y="334" text-anchor="start">Pilar do Sul</text>
-          <text x="330" y="379" text-anchor="middle">Buri</text>
-          <text x="173" y="334" text-anchor="end">Taquarivaí</text>
-          <text x="86" y="254" text-anchor="end">Campina do<tspan x="86" dy="13">Monte Alegre</tspan></text>
-          <text x="86" y="176" text-anchor="end">Paranapanema</text>
-          <text x="173" y="99" text-anchor="end">Rechã</text>
-        </g>
-      </svg>
+
+    <!-- mapa desenhado pelo cobertura.js a partir de assets/cobertura/mapa.json -->
+    <div class="covermap">
+      <div class="covermap__frame">
+        <svg class="covermap__svg" id="coverMap" viewBox="0 0 1100 585" role="img" aria-labelledby="coverMapTitle coverMapDesc">
+          <title id="coverMapTitle">Cobertura da Flyconecta no sudoeste paulista</title>
+          <desc id="coverMapDesc">Angatuba, Buri, Campina do Monte Alegre, Capão Bonito, Itapetininga, Paranapanema, Pilar do Sul, Rechã, São Miguel Arcanjo, Sorocaba e Taquarivaí, ligadas ao núcleo da rede Flyconecta.</desc>
+          <defs>
+            <radialGradient id="coverFade">
+              <stop offset=".34" stop-color="white" stop-opacity=".98"/>
+              <stop offset=".70" stop-color="white" stop-opacity=".73"/>
+              <stop offset="1" stop-color="black"/>
+            </radialGradient>
+            <mask id="coverFadeMask" x="0" y="0" width="100%" height="100%">
+              <rect width="100%" height="100%" fill="url(#coverFade)"/>
+            </mask>
+            <pattern id="coverGrid" width="31" height="31" patternUnits="userSpaceOnUse">
+              <path class="covermap__grid" d="M31 0H0V31" fill="none" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#coverGrid)"/>
+          <g data-layer="districts" mask="url(#coverFadeMask)"></g>
+          <g data-layer="routes"></g>
+          <g data-layer="pulses"></g>
+          <g data-layer="places"></g>
+          <g data-layer="hub" aria-hidden="true">
+            <circle class="covermap__halo" r="32"/>
+            <circle class="covermap__halo" r="26"/>
+            <circle class="covermap__hub" r="20"/>
+            <path class="covermap__wifi" d="M-10 -3a15 15 0 0 1 20 0m-16 4a9 9 0 0 1 12 0"/>
+            <circle class="covermap__hubdot" cy="5" r="1.5"/>
+          </g>
+        </svg>
+      </div>
     </div>
   </div>
 </section>
@@ -565,8 +560,8 @@
 <!-- ===== CTA final ===== -->
 <section class="cta">
   <div class="wrap cta__inner">
-    <h2>Pronto para uma internet que voa?</h2>
-    <p>Contrate on-line em minutos ou fale agora com o nosso time.</p>
+    <h2>Modo black ligado</h2>
+    <p>Sorte dobrada e ajuda dobrada para quem contrata a Flyconecta. Chame a gente e contrate agora: a ação vale até domingo, 29/11.</p>
     <div class="cta__actions">
       <a class="btn btn--light btn--lg" href="#planos">Escolher meu plano</a>
       <a class="btn btn--wa btn--lg" data-ref="site-cta-whatsapp" href="https://wa.me/5515997388161" target="_blank" rel="noopener">WhatsApp (15) 99738-8161</a>
@@ -656,5 +651,6 @@
 </a>
 
 <script src="script.js?v=77"></script>
+<script src="cobertura.js?v=2"></script>
 </body>
 </html>
