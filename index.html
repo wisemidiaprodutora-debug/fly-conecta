@@ -9,17 +9,16 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&family=Sansation:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=83">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=84">
 </head>
-<body class="tema-black">
+<body>
 
 <!-- ===== Header ===== -->
 <header class="header" id="topo">
   <div class="wrap header__inner">
     <a href="#topo" class="brand" aria-label="Flyconecta — início">
-      <img class="brand__dark" src="assets/logo-flyconecta-dark.png" alt="Flyconecta" width="205" height="50">
-      <img class="brand__light" src="assets/logo-flyconecta-white.png" alt="" width="205" height="50" aria-hidden="true">
+      <img src="assets/logo-flyconecta-dark.png" alt="Flyconecta" width="205" height="50">
     </a>
 
     <nav class="nav" id="nav">
@@ -48,21 +47,19 @@
 
 <main>
 
-<!-- ===== Hero — campanha + planos rotativos =====
-     Campanha Black (23/11 a 29/11): para voltar à Conexão Premiada, reverter o commit da campanha Black. -->
-<section class="hero hero--black" id="hero">
-  <div class="hero__glow" aria-hidden="true"></div>
+<!-- ===== Hero — campanha + planos rotativos ===== -->
+<section class="hero" id="hero">
   <div class="wrap hero__grid">
     <div class="hero__promo">
-      <p class="hero__eyebrow">Modo black ligado · 23 a 29/11</p>
-      <h1 class="hero__title">Sorte dobrada e ajuda&nbsp;dobrada</h1>
-      <p class="hero__text">Contrate a Flyconecta esta semana e ganhe <strong>o dobro de números da sorte</strong> na Conexão Premiada. A doação à <strong>Casa de Repouso Nova Família</strong> também dobra.</p>
-      <p class="hero__draw">Sorteio ao vivo em <strong>28/12</strong>. <a href="regulamento/">Ver regulamento</a></p>
-      <p class="hero__legal">Válido até 29/11, às 23h59.</p>
+      <p class="hero__eyebrow">Campanha do mês</p>
+      <h1 class="hero__title">Assine a Fly e concorra na Conexão&nbsp;Premiada</h1>
+      <p class="hero__text">A cada contrato assinado você recebe um número da sorte e concorre a <strong>4 iPhones 17</strong>, <strong>4 Alexas</strong>, <strong>1 Smart TV 50"</strong> e <strong>1 scooter elétrica</strong>.</p>
+      <p class="hero__draw">Sorteio dia <strong>28/12</strong>, ao vivo. <a href="regulamento/">Ver regulamento</a></p>
     </div>
 
     <figure class="hero__campaign">
-      <img class="hero__black" src="assets/black/modo-black.webp" alt="Modo Black — Flyconecta" width="2000" height="1114">
+      <img class="hero__seal" src="assets/hero/selo.png" alt="Selo Conexão Premiada — Flyconecta" width="760" height="397">
+      <img class="hero__prizes" src="assets/hero/premios.png" alt="Prêmios: scooter elétrica, 4 iPhones 17, Alexas e Smart TV 50 polegadas" width="820" height="409">
     </figure>
 
     <div class="hero__side">
@@ -83,7 +80,7 @@
     <div class="strip__item"><b>11</b><span><a href="#cobertura">cidades atendidas</a></span></div>
     <div class="strip__item"><b>70+</b><span>canais de TV inclusos</span></div>
     <div class="strip__item">
-      <b>5P1P</b><span>Ajuda dobrada na semana Black · <a href="#social">saiba mais</a></span>
+      <b>5P1P</b><span>1 refeição doada a cada 5 planos · <a href="#social">saiba mais</a></span>
     </div>
   </div>
 </section>
@@ -102,7 +99,6 @@
         <h3>FlyLight</h3>
         <div class="plan__speed">300 <span>MEGA</span></div>
         <div class="plan__price"><i>R$</i> 89<sup>,90</sup> <span>/mês</span></div>
-        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlyLight">+ de 60 canais de TV</a></li>
@@ -115,7 +111,6 @@
         <h3>FlySpeed</h3>
         <div class="plan__speed">600 <span>MEGA</span></div>
         <div class="plan__price"><i>R$</i> 99<sup>,90</sup> <span>/mês</span></div>
-        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlySpeed">+ de 70 canais de TV</a></li>
@@ -130,7 +125,6 @@
         <h3>FlyPower</h3>
         <div class="plan__speed">1 <span>GIGA</span></div>
         <div class="plan__price"><i>R$</i> 119<sup>,90</sup> <span>/mês</span></div>
-        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlyPower">+ de 70 canais de TV</a></li>
@@ -144,7 +138,6 @@
         <h3>FlySeleção</h3>
         <div class="plan__speed">1 <span>GIGA</span></div>
         <div class="plan__price"><i>R$</i> 149<sup>,90</sup> <span>/mês</span></div>
-        <p class="plan__black"><b>Dobro de números da sorte</b></p>
         <ul class="plan__features">
           <li>Wi-Fi de alta cobertura incluso</li>
           <li><a href="#tv" data-plano="FlySeleção">+ de 70 canais de TV</a></li>
@@ -217,17 +210,10 @@
 <section class="section social" id="social">
   <div class="social__bg" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="wrap">
-    <header class="social__head social__head--black">
-      <div>
-        <span class="eyebrow">5P1P · Ação do mês</span>
-        <h2>A cada 5 planos vendidos, 1 refeição doada</h2>
-        <p>O 5P1P (5 planos, 1 refeição) é o programa social da Flyconecta. Funciona assim: a cada 5 planos Flyconecta vendidos, doamos 1 refeição a uma instituição da nossa região. Quando você assina a Flyconecta, você também ajuda a colocar comida na mesa de quem precisa.</p>
-      </div>
-      <!-- Campanha Black (23/11 a 29/11) -->
-      <aside class="social__double">
-        <img src="assets/black/selo-2x.webp" alt="2X" width="1000" height="548" loading="lazy">
-        <p><b>Ajuda dobrada</b> Na semana do Modo Black, a doação à Casa de Repouso Nova Família dobra. Quem contrata ajuda em dobro.</p>
-      </aside>
+    <header class="social__head">
+      <span class="eyebrow">5P1P · Ação do mês</span>
+      <h2>A cada 5 planos vendidos, 1 refeição doada</h2>
+      <p>O 5P1P (5 planos, 1 refeição) é o programa social da Flyconecta. Funciona assim: a cada 5 planos Flyconecta vendidos, doamos 1 refeição a uma instituição da nossa região. Quando você assina a Fly, você também ajuda a colocar comida na mesa de quem precisa.</p>
     </header>
 
     <div class="social__inner">
@@ -235,7 +221,7 @@
            O conteúdo abaixo só aparece enquanto a API não responde. -->
       <article class="inst">
         <figure class="inst__photo">
-          <img src="assets/black/modo-black.webp" alt="Modo Black — Flyconecta" width="640" height="480" loading="lazy">
+          <img src="assets/icon-flyconecta.png" alt="Flyconecta" width="640" height="480" loading="lazy">
         </figure>
         <div class="inst__body">
           <span class="inst__label">Instituição ajudada no mês</span>
@@ -560,8 +546,8 @@
 <!-- ===== CTA final ===== -->
 <section class="cta">
   <div class="wrap cta__inner">
-    <h2>Modo black ligado</h2>
-    <p>Sorte dobrada e ajuda dobrada para quem contrata a Flyconecta. Chame a gente e contrate agora: a ação vale até domingo, 29/11.</p>
+    <h2>Pronto para uma internet que voa?</h2>
+    <p>Contrate on-line em minutos ou fale agora com o nosso time.</p>
     <div class="cta__actions">
       <a class="btn btn--light btn--lg" href="#planos">Escolher meu plano</a>
       <a class="btn btn--wa btn--lg" data-ref="site-cta-whatsapp" href="https://wa.me/5515997388161" target="_blank" rel="noopener">WhatsApp (15) 99738-8161</a>
