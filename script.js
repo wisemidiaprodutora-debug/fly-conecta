@@ -92,7 +92,7 @@
       { nome: 'FlyLight', ref: 'site-hero-flylight', num: '300', un: 'MEGA', preco: ['89', '90'] },
       { nome: 'FlySpeed', ref: 'site-hero-flyspeed', num: '600', un: 'MEGA', preco: ['99', '90'] },
       { nome: 'FlyPower', ref: 'site-hero-flypower', num: '1', un: 'GIGA', preco: ['119', '90'], tag: 'Mais popular' },
-      { nome: 'FlySeleção', ref: 'site-hero-flyselecao', num: '1', un: 'GIGA', preco: ['149', '90'] }
+      { nome: 'FlyUltra', ref: 'site-hero-flyultra', num: '1', un: 'GIGA', preco: ['149', '90'] }
     ];
 
     PLANOS.forEach(function (p, i) {
@@ -304,14 +304,14 @@
 
     // Cada canal lista os planos que o incluem (campo "planos"); plano sem
     // nenhum canal cadastrado mostra aviso de grade em breve.
-    var PLANOS = ['FlyLight', 'FlySpeed', 'FlyPower', 'FlySeleção'];
+    var PLANOS = ['FlyLight', 'FlySpeed', 'FlyPower', 'FlyUltra'];
 
     // Streamings inclusos em cada plano (aparecem na aba acima da grade).
     var STREAMINGS = {
       'FlyLight': ['Fly Play'],
       'FlySpeed': ['Fly Play', 'Watch'],
       'FlyPower': ['Fly Play', 'Watch'],
-      'FlySeleção': ['Fly Play', 'Premiere']
+      'FlyUltra': ['Fly Play', 'Premiere']
     };
     var streams = document.getElementById('channelStreams');
 
@@ -449,7 +449,7 @@
       });
     }
 
-    fetch('data/canais.json', { headers: { 'Accept': 'application/json' } })
+    fetch('data/canais.json?v=2', { headers: { 'Accept': 'application/json' } })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
       .then(function (data) {
         all = Array.isArray(data.canais) ? data.canais : [];
